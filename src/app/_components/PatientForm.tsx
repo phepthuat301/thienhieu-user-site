@@ -153,9 +153,24 @@ export default function PatientForm() {
     // ─── Main Form ───
     return (
         <div className="page-container">
+            {/* Step Counter */}
+            <div style={{ textAlign: 'center', marginBottom: 8 }}>
+                <span style={{
+                    fontSize: '0.75rem',
+                    fontWeight: 700,
+                    color: 'var(--success-dark)',
+                    background: 'var(--success-bg)',
+                    padding: '4px 14px',
+                    borderRadius: 'var(--radius-full)',
+                    letterSpacing: '0.04em',
+                }}>
+                    ● BƯỚC {step + 1} CỦA {STEPS.length}
+                </span>
+            </div>
+
             {/* Header */}
             <div className="page-header">
-                <div className="page-logo">🏥</div>
+                <img src="/logo.png" alt="Thiên Hiếu" style={{ width: 56, height: 56, borderRadius: '50%', objectFit: 'cover', margin: '0 auto 8px' }} />
                 <h1>Thiên Hiếu</h1>
                 <p>Phòng Khám Vật Lý Trị Liệu</p>
             </div>
@@ -188,25 +203,31 @@ export default function PatientForm() {
 
                         <div className="form-group">
                             <label className="form-label">Họ và tên *</label>
-                            <input
-                                className="neu-input"
-                                type="text"
-                                placeholder="Nguyễn Văn A"
-                                value={form.name}
-                                onChange={(e) => update('name', e.target.value)}
-                                autoFocus
-                            />
+                            <div className="input-with-icon">
+                                <User size={18} />
+                                <input
+                                    className="neu-input"
+                                    type="text"
+                                    placeholder="Ví dụ: Nguyễn Văn A"
+                                    value={form.name}
+                                    onChange={(e) => update('name', e.target.value)}
+                                    autoFocus
+                                />
+                            </div>
                         </div>
 
                         <div className="form-group">
                             <label className="form-label">Số điện thoại *</label>
-                            <input
-                                className="neu-input"
-                                type="tel"
-                                placeholder="0901 234 567"
-                                value={form.phone}
-                                onChange={(e) => update('phone', e.target.value)}
-                            />
+                            <div className="input-with-icon">
+                                <Phone size={18} />
+                                <input
+                                    className="neu-input"
+                                    type="tel"
+                                    placeholder="09xxxxxxxx"
+                                    value={form.phone}
+                                    onChange={(e) => update('phone', e.target.value)}
+                                />
+                            </div>
                         </div>
 
                         <div style={{ display: 'flex', gap: 12 }}>

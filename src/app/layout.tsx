@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title: "Thiên Hiếu - Phòng Khám Vật Lý Trị Liệu",
   description: "Đăng ký thông tin khám vật lý trị liệu tại Thiên Hiếu. Nhanh chóng, tiện lợi, dành cho mọi lứa tuổi.",
   icons: {
-    icon: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏥</text></svg>",
+    icon: "/logo.png",
   },
 };
 
